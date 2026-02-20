@@ -53,7 +53,7 @@ export async function runPostInstallScripts(scripts: BashCommand[]): Promise<voi
     const spinner = ora(cmd.description).start();
     try {
       // Run the bash command and wait for it to complete
-      await execa('bash', ['-c', cmd.script], { stdio: 'pipe' });
+      await execa('bash', ['sudo', '-c', cmd.script], { stdio: 'pipe' });
       spinner.succeed(`${cmd.description} - completed`);
       results.successful.push(cmd.description);
     } catch (error) {

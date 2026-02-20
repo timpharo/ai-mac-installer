@@ -23,9 +23,10 @@ export const SOFTWARE_LIST: SoftwarePackage[] = [
   { name: 'Maven', brew: 'maven', type: 'formula' },
   { name: 'Kube CTL', brew: 'kubernetes-cli', type: 'formula' },
   { name: 'NVM', brew: 'nvm', type: 'formula' },
-  { name: 'Node.js', brew: 'node', type: 'formula' },
   { name: 'Docker', brew: 'docker', type: 'cask' },
+  { name: 'Jetbrains Toolbox', brew: 'jetbrains-toolbox', type: 'cask' },
   { name: 'IntelliJ Ultimate', brew: 'intellij-idea', type: 'cask' },
+  { name: 'Datagrip', brew: 'datagrip', type: 'cask' },
 ];
 
 export const POST_INSTALL_SCRIPTS: BashCommand[] = [
